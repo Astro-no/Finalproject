@@ -26,7 +26,7 @@ class APIServer:
 server = APIServer('192.168.0.111', '8080')
 
 # Use wlan0 as the network interface
-intF = 'wlp58s0:'
+intF = 'wlan0'
 
 def is_private_ip(ip_address):
     '''
@@ -120,7 +120,7 @@ def setup_database():
 
 def send_email(subject, body):
     sender_email = 'wschool752@gmail.com'
-    receiver_email = 'festusgitahik@gmail.com'
+    receiver_email = 'jobnjenga6160@outlook.com'
     password = 'eiyztdafsyawoblh'
 
     message = MIMEText(body)

@@ -223,3 +223,9 @@
 {"level":"info","message":"Server started on http://localhost:3000","timestamp":"2024-06-07T03:24:40.547Z"}
 {"level":"info","message":"Server started on http://localhost:3000","timestamp":"2024-06-07T03:24:45.685Z"}
 {"level":"info","message":"Server started on http://localhost:3000","timestamp":"2024-06-07T09:09:21.217Z"}
+{"level":"info","message":"Server started on http://localhost:3000","timestamp":"2025-09-07T15:06:22.813Z"}
+{"level":"info","message":"Server started on http://localhost:3000","timestamp":"2025-09-07T20:34:51.497Z"}
+{"level":"info","message":"Server started on http://localhost:3000","timestamp":"2025-09-07T20:42:36.547Z"}
+{"level":"info","message":"Server started on http://localhost:3000","timestamp":"2025-09-07T21:46:22.129Z"}
+{"level":"info","message":"Server started on http://localhost:3000","timestamp":"2025-09-07T22:11:49.093Z"}
+{"code":"SQLITE_BUSY","errno":5,"level":"error","message":"Error occurred executing query: SQLITE_BUSY: database is locked","stack":"Error: SQLITE_BUSY: database is locked","timestamp":"2025-09-07T22:11:49.093Z"}

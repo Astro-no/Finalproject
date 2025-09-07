@@ -18,7 +18,7 @@ class Packet(db.Model):
     packet_size = db.Column(db.Integer, nullable=False)
     anomaly_flag = db.Column(db.Boolean, nullable=False)
 
-@app.before_first_request
+@app.before_request
 def create_tables():
     db.create_all()
 

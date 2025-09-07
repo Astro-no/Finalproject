@@ -48,3 +48,4 @@
 {"level":"error","message":"an error occured","timestamp":"2024-06-07T02:01:14.429Z"}
 {"level":"error","message":"an error occured","timestamp":"2024-06-07T02:23:18.172Z"}
 {"level":"error","message":"an error occured","timestamp":"2024-06-07T02:23:18.172Z"}
+{"code":"SQLITE_BUSY","errno":5,"level":"error","message":"Error occurred executing query: SQLITE_BUSY: database is locked","stack":"Error: SQLITE_BUSY: database is locked","timestamp":"2025-09-07T22:11:49.093Z"}
